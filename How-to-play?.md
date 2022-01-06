@@ -25,4 +25,4 @@ You should now see the image below with the level number you selected (0 in the 
 
 - **The red players are the Pokemons.**
 
-![05](https://user-images.githubusercontent.com/93255163/148430642-dfb4f9e3-02d0-489d-b15b-67972730ee78.png)
+![צילום מסך 2022-01-06 202025](https://user-images.githubusercontent.com/93255163/148431463-d1f7216e-ea3d-4ddb-b91b-d6255c4daa22.png)
