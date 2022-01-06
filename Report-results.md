@@ -1,6 +1,6 @@
 **Game results at each level:**
 
-![צילום מסך 2022-01-06 214201](https://user-images.githubusercontent.com/93255163/148441651-bb0db399-d5d0-460f-accf-8aabe9b597d7.png)
+![צילום מסך 2022-01-06 234042](https://user-images.githubusercontent.com/93255163/148456093-52864f65-c895-41f2-9567-5555a6c4b18f.png)
 
 **Screenshots:**
 
